@@ -12,9 +12,10 @@
 # Shopping Card
 ## Start
 ![Shopping Card – Start](https://user-images.githubusercontent.com/52453479/112488813-ca521880-8d75-11eb-9744-17b08535180a.png)
+![Shopping Card](https://user-images.githubusercontent.com/52453479/112488814-caeaaf00-8d75-11eb-8283-4208ce2c8202.png)
 ## Check Out
 ![Shopping Card – Check Out](https://user-images.githubusercontent.com/52453479/112488808-ca521880-8d75-11eb-969c-610df881275e.png)
 ## Payment
 ![Shopping Card – Payment](https://user-images.githubusercontent.com/52453479/112488811-ca521880-8d75-11eb-9990-816941560512.png)
-![Shopping Card](https://user-images.githubusercontent.com/52453479/112488814-caeaaf00-8d75-11eb-8283-4208ce2c8202.png)
+
 
